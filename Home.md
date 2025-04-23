@@ -2,7 +2,7 @@
 
 下載安裝程式
 
-前往官網：https://windsurf.dev/
+前往官網：https://windsurf.com/
 
 點擊「Download for Windows」按鈕，下載最新版安裝檔（約 70 MB）。
 
