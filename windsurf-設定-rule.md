@@ -1,5 +1,7 @@
 ## windsurf 設定 rule
 
+這是全域的設定
+
 有 **Rule,Workflows, Memory**
 
 * 設定位置
