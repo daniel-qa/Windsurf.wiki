@@ -6,12 +6,13 @@ Windsurf 的 Assistant Profile 可以長期帶入（就像 Claude 的 soul）
 
 Windsurf 的 Project Instructions 可以整專案生效
 
-也可以在 Repo 裡放 /docs/soul.md 讓 AI 最佳化整個專案的行為
+也可以在 Repo 裡放 **/docs/soul.md** 讓 AI 最佳化整個專案的行為
 
 WindSurf 本質上就是一個超強的「AI 開發伴侶」，
+
 Soul Document 在這裡完全是「工程級 System Prompt」。
 
-🔥 實務建議：你的 Soul Document 怎麼開始？
+### 實務建議：你的 Soul Document 怎麼開始？
 
 你可以先寫 最小版 MVP：
 
