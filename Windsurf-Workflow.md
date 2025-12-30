@@ -1,5 +1,11 @@
 [#](https://docs.windsurf.com/zh/windsurf/cascade/workflows?utm_source=chatgpt.com)
 
+workflow 有分公開和專案用
+```
+ C:\Users\daniel\.codeium\windsurf\global_workflows\test-new-change.md
+ C:\IES5\TEAMModelOS\TEAMModelOS\.windsurf\workflows\my-workflow.md
+```
+
 **Windsurf 的 Workflow 本質上就是「把一組 prompt / 步驟文字化、結構化」，存成 Markdown 文件，然後 Cascade 幫你「按順序執行」這些步驟。**
 
 可以想像成：
