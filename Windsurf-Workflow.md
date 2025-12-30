@@ -2,7 +2,7 @@
 
 
 
-要执行工作流，用户只需在 Cascade 中使用 /[workflow-name] 命令调用它。
+要执行工作流，用户只需在 Cascade 中使用 **/[workflow-name]** 命令调用它。
 
 你可以在一个工作流内调用其他工作流！
 
