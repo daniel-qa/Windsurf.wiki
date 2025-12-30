@@ -1,5 +1,35 @@
 [#](https://docs.windsurf.com/zh/windsurf/cascade/workflows?utm_source=chatgpt.com)
 
+Windsurf 的 Workflow 本質上就是「把一組 prompt / 步驟文字化、結構化」，存成 Markdown 文件，然後 Cascade 幫你「按順序執行」這些步驟。
+
+可以想像成：
+
+
+* **Prompt = 單個任務**
+
+例如「幫我改成標準格式、檢查語法、生成 commit message」。
+
+** **Workflow = 任務清單**
+
+把多個 prompt 串起來，按順序跑，像自動化腳本，但全是文字描述而非程式碼。
+
+
+執行方式
+
+在 Cascade 輸入 **/workflowName** → Windsurf 就**讀 Markdown 裡每一行 prompt → 逐一執行 → 產生結果**。
+
+✨ 好處是：
+
+不需要每次都手打 prompt
+
+可以分享給團隊
+
+可版本控制（存在 repo 裡）
+
+可跨 workflow 呼叫，像小模組化
+
+所以，Workflow 就像 「文字化的自動化任務腳本」，而不是一個程式碼工具。
+
 
 
 要执行工作流，用户只需在 Cascade 中使用 **/[workflow-name]** 命令调用它。
