@@ -4,3 +4,5 @@
 
 
 * [防止幻覺](https://github.com/daniel-qa/Windsurf/wiki/%E9%98%B2%E6%AD%A2%E5%B9%BB%E8%A6%BA) 
+
+* [Memories 設定](https://github.com/daniel-qa/Windsurf/wiki/Memories-%E8%A8%AD%E5%AE%9A)
