@@ -4,7 +4,46 @@
 | Workflows | DDD、測試碼、Code Review、文件流程 |
 | Memories  | 專案背景、技術棧、長期偏好            |
 
+**必須是有角色和從屬關係的描敘**
 
+一句工程級結論：
+
+***Windsurf Memory 必須是「有角色、有責任、有從屬關係」的語意描述，而不是純資料結構。***
+
+AI 的內部推理不是靠欄位，而是靠：
+
+```
+角色（Role / Responsibility）
+
+關係（Ownership / Dependency）
+
+邊界（Boundary / Context）
+
+流向（Flow）
+```
+
+如果只存：
+
+```
+{ id, name, gradeId, semesterId }
+```
+
+
+AI 只能知道：
+
+這是一個物件
+
+但如果存：
+
+```
+Volume 是隸屬於 School 的冊別聚合實體，用於課綱與分享流程
+```
+
+AI 才知道：
+
+**這是誰的東西、負責什麼、在哪個世界**
+
+***
 
 * **Memory 的用途是：**
 
