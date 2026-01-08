@@ -1,5 +1,9 @@
 ## windsurf 設定 rule
 
+* **rule 設定位置**
+
+![alt](https://github.com/daniel-qa/Windsurf/blob/main/PIC/windsurf_rule.png?raw=true)
+
 這是全域的設定
 
 有 **Rule,Workflows, Memory**
