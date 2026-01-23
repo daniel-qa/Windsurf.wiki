@@ -1,3 +1,31 @@
+
+```
+npm install -g @beads/bd
+```
+（安裝後 bd 也會是可執行命令）
+
+安裝完後可以測試：
+
+```
+bd version
+bd help
+```
+bd 是 CLI 工具本體；安裝完還需要在專案裡初始化才真正開始用：
+
+
+
+```
+bd init
+```
+這會建立 .beads/ 工作目錄。
+
+如果安裝後出現 command not found，通常是 PATH 沒設好，把 Go bin 路徑加進去就 OK。
+
+
+
+
+***
+
 試試 Beads
 
 * 1 .那就開一個新資料夾：
