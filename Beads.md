@@ -1,6 +1,6 @@
 試試 Beads
 
-那就開一個新資料夾：
+* 1 .那就開一個新資料夾：
 
 ```
 mkdir beads-playground
@@ -9,6 +9,14 @@ git init
 ```
 為什麼一定要 git？
 因為 Beads = Git-native 記憶系統，沒有 git 就沒有「長期記憶」。
+
+* 2 .安裝 Beads（最重要的一步）
+
+在 專案根目錄 執行：
+
+```
+curl -fsSL https://beads.dev/install.sh | bash
+```
 
 ***
 
