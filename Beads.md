@@ -1,4 +1,4 @@
-
+* 安裝 beads
 ```
 npm install -g @beads/bd
 ```
