@@ -23,3 +23,5 @@
 Yegge 的隱含規則其實是：
 
 只要你會對 AI 說「等一下再做」，那就該拆成 bead
+
+**在 Windsurf 裡，把 AI 當「一次性 contractor」，把 Beads 當「唯一真實的專案記憶」。**
