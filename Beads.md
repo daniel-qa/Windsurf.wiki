@@ -14,9 +14,13 @@ git init
 
 在 專案根目錄 執行：
 
-```
+打開「Git Bash」
+
+不是 cmd，不是 PowerShell，是 Git Bash
+
+再執行一次
+
 curl -fsSL https://beads.dev/install.sh | bash
-```
 
 ```
 curl -fsSL https://beads.dev/install.sh | bash
