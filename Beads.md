@@ -18,6 +18,10 @@ git init
 curl -fsSL https://beads.dev/install.sh | bash
 ```
 
+```
+curl -fsSL https://beads.dev/install.sh | bash
+```
+
 ***
 
 * **AI 的記憶**
