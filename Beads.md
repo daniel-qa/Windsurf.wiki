@@ -1,5 +1,17 @@
-* AI 的記憶
+試試 Beads
 
+那就開一個新資料夾：
+
+```
+mkdir beads-playground
+cd beads-playground
+git init
+```
+
+
+***
+
+* **AI 的記憶**
 
 「Agent 一次只做一件事，做完就重開」
 
