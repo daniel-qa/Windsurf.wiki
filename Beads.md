@@ -7,7 +7,8 @@ mkdir beads-playground
 cd beads-playground
 git init
 ```
-
+為什麼一定要 git？
+因為 Beads = Git-native 記憶系統，沒有 git 就沒有「長期記憶」。
 
 ***
 
