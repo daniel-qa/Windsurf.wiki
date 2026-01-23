@@ -25,7 +25,13 @@ curl -fsSL https://beads.dev/install.sh | bash
 ```
 curl -fsSL https://beads.dev/install.sh | bash
 ```
+3️⃣ 確認安裝成功（關鍵檢查點）
 
+馬上執行：
+
+```
+bd status
+```
 ***
 
 * **AI 的記憶**
