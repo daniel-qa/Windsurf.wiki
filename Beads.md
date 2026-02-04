@@ -1,5 +1,12 @@
 * 在 Windsurf 中使用 beads
 
+```
+bd status
+
+bd list
+```
+***
+
 * **第一步：確認 Windsurf 是從正確資料夾開啟**
 
 一定要用這種方式開：
