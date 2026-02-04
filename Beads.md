@@ -18,6 +18,25 @@ Windsurf 會把「開啟的資料夾」當作 repo root
 beads 會根據 git root 找 .beads
 ```
 
+**第二步：確認 Windsurf 能看到 AGENTS.md**
+
+你 bd init 時已建立：
+
+```
+ClientApp/AGENTS.md
+```
+
+這個檔案就是 agent 的 landing instruction。
+
+在 Windsurf 中：
+
+打開 AGENTS.md
+
+確認內容存在
+
+不用改（除非你要自訂行為）
+
+
 ***
 
 一句話架構
