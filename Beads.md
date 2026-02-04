@@ -1,5 +1,20 @@
 * 在 Windsurf 中使用 beads
 
+一句話架構
+
+```
+Beads 是「repo 層級的本地記憶庫」
+Windsurf 是「對話介面 + agent 執行環境」
+```
+
+兩者透過：
+
+```
+AGENTS.md  +  git repo  +  beads.db
+```
+
+串起來。
+
 
 ***
 
