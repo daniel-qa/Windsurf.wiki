@@ -1,3 +1,7 @@
+* 在 Windsurf 中使用 beads
+
+
+***
 
 ### .beads/ 全部本地化（gitignore）
 
