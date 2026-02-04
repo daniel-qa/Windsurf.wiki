@@ -37,6 +37,28 @@ ClientApp/AGENTS.md
 不用改（除非你要自訂行為）
 
 
+**第三步：在 Windsurf 對話中觸發 beads**
+
+現在可以在 chat 裡直接問，例如：
+
+What is the architecture of this project?
+
+
+或
+
+Summarize the Vue structure of this repo.
+
+
+Windsurf agent 會：
+
+讀 repo 結構
+
+查 beads index
+
+建立記憶
+
+回答
+
 ***
 
 一句話架構
