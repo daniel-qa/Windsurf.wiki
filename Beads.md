@@ -1,3 +1,15 @@
+```
+Beads 是「結構化 issue 系統」，不是聊天紀錄器。
+
+如果你想讓它真的成為專案大腦，需要：
+
+明確建立 issue
+
+或在 AGENTS.md 規範 feature 必須追蹤
+```
+
+***
+
 * 在 Windsurf 中使用 beads
 
 ```
