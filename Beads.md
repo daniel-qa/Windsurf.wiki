@@ -18,6 +18,14 @@ your-project/
 
 .beads/ 是 Git repo 的一部分
 
+也就是說：
+
+Bead = Git tracked file 中的一行資料
+
+**記憶 = commit history**
+
+**決策變更 = git diff**
+
 ***
 
 * 安裝 beads
