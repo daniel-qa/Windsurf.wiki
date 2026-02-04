@@ -6,8 +6,8 @@
 | 可審計         | diff / log        |
 | 可回滾         | reset / revert    |
 
-Git 對 Beads 來說，不是版本控制，而是「時間 + 因果 + 決策」的儲存引擎。
-Beads 則是把 Git 從 code history，升級成 AI 的 long-term memory graph。
+Git 對 Beads 來說，不是版本控制，而是「**時間 + 因果 + 決策**」的儲存引擎。
+Beads 則是把 Git 從 code history，升級成 AI 的 **long-term memory graph**。
 ***
 
 Beads 跟 Git 的實際關連結構
