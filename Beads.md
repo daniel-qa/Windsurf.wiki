@@ -1,3 +1,50 @@
+
+### .beads/ 全部本地化（gitignore）
+
+實作步驟
+
+1️⃣ 在專案 .gitignore 加上：
+
+```
+# AI local memory (Beads)
+.beads/
+```
+
+2️⃣ 初始化 Beads（只存在本地）
+
+```
+bd init
+```
+
+3️⃣ 確認不會被追蹤
+
+```
+git status
+# 不會出現 .beads/
+```
+
+👉 這時 Beads = 本地 long-term memory
+
+👉 remote repo 完全無感
+
+👍 優點
+
+0 風險
+
+不影響任何人
+
+最簡單
+
+適合個人使用 Windsurf
+
+⚠️ 代價
+
+換機器 / 重新 clone → 記憶消失
+
+無法共享 AI 決策
+
+***
+
 目標先對齊需求：
 
 本地用 Beads / Windsurf 當 AI 長期記憶，但「完全不影響 remote repo」
