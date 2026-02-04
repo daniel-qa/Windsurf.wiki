@@ -1,4 +1,6 @@
 
+* [AI Agent](https://github.com/daniel-qa/Windsurf/wiki/AI-Agent)
+
 * [「AI 讀本」（Agent-Readable Documentation）](https://github.com/daniel-qa/Windsurf/wiki/%E3%80%8CAI-%E8%AE%80%E6%9C%AC%E3%80%8D%EF%BC%88Agent%E2%80%90Readable-Documentation%EF%BC%89)
 
 * [Beads](https://github.com/daniel-qa/Windsurf/wiki/Beads)
