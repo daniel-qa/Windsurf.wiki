@@ -1,3 +1,13 @@
+目標先對齊需求：
+
+本地用 Beads / Windsurf 當 AI 長期記憶，但「完全不影響 remote repo」
+
+也就是： 不 push .beads/  不讓 PR / CI / 同事看到
+
+但本地依然有持久記憶
+
+***
+
 | Windsurf 需要 | Git + Beads 提供    |
 | ----------- | ----------------- |
 | 任務續跑        | persistent state  |
