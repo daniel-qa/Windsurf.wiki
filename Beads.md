@@ -1,5 +1,25 @@
 * 在 Windsurf 中使用 beads
 
+* **第一步：確認 Windsurf 是從正確資料夾開啟**
+
+一定要用這種方式開：
+
+Open Folder → 選擇：
+```
+C:\IESS\TEAMModelOS\TEAMModelOS\ClientApp
+```
+
+不要只開單一檔案。
+
+原因：
+
+```
+Windsurf 會把「開啟的資料夾」當作 repo root
+beads 會根據 git root 找 .beads
+```
+
+***
+
 一句話架構
 
 ```
