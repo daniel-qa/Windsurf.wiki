@@ -59,6 +59,20 @@ Windsurf agent 會：
 
 回答
 
+* **如何確認 beads 真的在運作？**
+
+在終端機執行：
+
+bd status
+
+
+或
+
+bd list
+
+
+如果有 issue 被建立（例如 ClientApp-a3f2dd 這種），代表 agent 有寫入記憶。
+
 ***
 
 一句話架構
