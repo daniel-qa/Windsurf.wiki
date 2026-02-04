@@ -3,7 +3,7 @@
 
 實作步驟
 
-1️⃣ 在專案 .gitignore 加上：
+1️⃣ 在專案 **.gitignore** 加上：
 
 ```
 # AI local memory (Beads)
