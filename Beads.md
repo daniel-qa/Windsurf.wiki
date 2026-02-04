@@ -1,3 +1,13 @@
+| Windsurf 需要 | Git + Beads 提供    |
+| ----------- | ----------------- |
+| 任務續跑        | persistent state  |
+| 不重複規劃       | historical memory |
+| 多代理協作       | mergeable memory  |
+| 可審計         | diff / log        |
+| 可回滾         | reset / revert    |
+
+
+***
 
 Beads 跟 Git 的實際關連結構
 
