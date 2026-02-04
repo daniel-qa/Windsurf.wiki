@@ -1,3 +1,25 @@
+
+Beads 跟 Git 的實際關連結構
+
+📁 專案裡的真實樣子
+```
+your-project/
+├─ .beads/
+│  ├─ issues.jsonl
+│  ├─ index.sqlite
+│  ├─ meta.json
+│  └─ ...
+├─ src/
+├─ package.json
+└─ .git/
+```
+
+關鍵是這句：
+
+.beads/ 是 Git repo 的一部分
+
+***
+
 * 安裝 beads
 ```
 npm install -g @beads/bd
