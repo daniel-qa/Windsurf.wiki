@@ -10,3 +10,15 @@ LLM
 LLM
  └─ 解讀結果，產出說明與建議
 ```
+
+這個 Workflow 是：
+
+❌ 不是寫死的 BPMN
+
+❌ 不是固定 DAG
+
+✅ 由 LLM 動態決策路徑
+
+所以它屬於：
+
+**LLM-driven Adaptive Workflow**
