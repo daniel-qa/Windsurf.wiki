@@ -1,4 +1,6 @@
 
+* [多語系翻譯字串處理](https://github.com/daniel-qa/Windsurf/wiki/%E5%A4%9A%E8%AA%9E%E7%B3%BB%E7%BF%BB%E8%AD%AF%E5%AD%97%E4%B8%B2%E8%99%95%E7%90%86)
+
 * [AI Agent](https://github.com/daniel-qa/Windsurf/wiki/AI-Agent)
 
 * [「AI 讀本」（Agent-Readable Documentation）](https://github.com/daniel-qa/Windsurf/wiki/%E3%80%8CAI-%E8%AE%80%E6%9C%AC%E3%80%8D%EF%BC%88Agent%E2%80%90Readable-Documentation%EF%BC%89)
