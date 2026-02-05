@@ -22,3 +22,7 @@ LLM
 所以它屬於：
 
 **LLM-driven Adaptive Workflow**
+
+* p.s
+
+正如克勞德所說，「沒人會來取代 grep。」
