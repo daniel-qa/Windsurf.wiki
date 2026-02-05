@@ -1,4 +1,4 @@
-在 Agent 架構中，Workflow 指的是由 LLM 主導、以 Skill 為單位、在 runtime 動態決策與調度 Tool 的任務執行流程。
+**在 Agent 架構中，Workflow 指的是由 LLM 主導、以 Skill 為單位、在 runtime 動態決策與調度 Tool 的任務執行流程。**
 
 ```
 LLM
