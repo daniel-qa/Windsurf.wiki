@@ -52,3 +52,5 @@
 Windsurf 會自動生成 diff patch
 
 不需要每次重打 prompt
+
+可以重複使用，方便新人或多任務
