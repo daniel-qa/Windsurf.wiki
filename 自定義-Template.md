@@ -1,6 +1,6 @@
 * 1 .建立 template
 
-例如你叫它 **insertSyllabus**，內容就是你固定 prompt：
+例如你叫它 **i18nSyllabus.md**，內容就是你固定 prompt：
 
 ```
 請在檔案 zh-TW.js 中做「局部修改」：只修改 syllabus 區塊。
