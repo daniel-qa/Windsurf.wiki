@@ -34,3 +34,21 @@
 - 不重新排序或格式化
 - 只修改 syllabus 區塊
 ```
+
+* 2 .呼叫 template
+
+假設 template 名叫 insertSyllabus，你只要在 Windsurf 裡打：
+
+```
+/insertSyllabus
+取得分享狀態失敗
+載入學科資料失敗
+載入分享課綱一覽失敗
+...
+```
+
+\ 後面接翻譯文字，每一行就是要插入的翻譯
+
+Windsurf 會自動生成 diff patch
+
+不需要每次重打 prompt
