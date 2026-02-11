@@ -7,7 +7,7 @@
 ClientApp（或 repo root） 建立一個人類可讀的資料夾
 
 ```
-/ai-knowledge/
+ClientApp/.ai/beads/i18n-insert-workflow.md
 ```
 
 
