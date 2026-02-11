@@ -9,7 +9,12 @@ ClientApp（或 repo root） 建立一個人類可讀的資料夾
 ```
 ClientApp/.ai/beads/i18n-insert-workflow.md
 ```
+.ai/ 在 Windsurf 裡本來就不是單純的「一般資料夾」，它是被當成 AI 專用的語意資源入口（convention-based special directory）。
 
+可以把它理解成一種「約定式資料夾（convention over configuration）」：
+
+不是因為它叫 .ai 才神奇，
+而是 Windsurf 寫死會去掃描這個位置，把裡面的內容當成 AI 可用知識來源。
 
 
 2 . 寫成「知識描述」，不是命令（這點非常重要）
