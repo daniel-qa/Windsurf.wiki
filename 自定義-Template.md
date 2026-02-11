@@ -1,3 +1,25 @@
+* 設定 value 規則
+```
+插入位置：implementationPlan 正下方
+
+縮排：8 個空格
+
+每個 key-value 都加逗號
+
+不改動上方任何內容
+
+只修改 syllabus 區塊
+
+key 命名：
+
+lowerCamelCase
+
+短、語意清楚
+
+不與現有 key 重複
+
+value：如果已存在相同內容，不要新增
+```
 
 * Template Ex
 ```
