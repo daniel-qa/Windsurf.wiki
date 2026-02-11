@@ -1,6 +1,6 @@
 * **增加語意 (semantics)**
 
-
+1 . 新增資料夾
 
 ClientApp（或 repo root） 建立一個人類可讀的資料夾
 
@@ -9,6 +9,68 @@ ClientApp（或 repo root） 建立一個人類可讀的資料夾
 ```
 
 
+
+2 . 寫成「知識描述」，不是命令（這點非常重要）
+
+**請用「解釋現況」語氣，而不是寫成 rule**。
+
+把下面內容放進去（可以直接用）：
+
+```
+# Bead: i18n Patch Namespace Strategy
+
+
+## Context
+
+
+This project uses a global `patch` namespace inside locale files
+to store cross-feature UI strings that may be reused across modules.
+
+
+Historically, this namespace acts as a shared terminology pool,
+not feature-specific translations.
+
+
+## Design Intent
+
+
+- Avoid duplicated wording across different features.
+- Prefer **semantic reuse** over creating new keys.
+- Keep git diffs minimal by inserting keys only at anchor points.
+- Maintain stable keys because external systems may reference them.
+
+
+## Naming Conventions
+
+
+- lowerCamelCase
+- concise noun-based wording
+- do not prefix with feature name (patch is already global)
+
+
+## When Adding New Strings
+
+
+Before creating a new key, always:
+
+
+1. Search existing keys in `patch`.
+2. If meaning overlaps, reuse the key.
+3. Only create new keys for genuinely new concepts.
+
+
+## Why This Matters
+
+
+Duplicate keys create:
+- translation drift
+- Crowdin conflicts
+- harder diff reviews
+- inconsistent UX wording
+
+
+This project optimizes for **terminology consistency over local clarity**.
+```
 
 ***
 
