@@ -1,3 +1,18 @@
+* **增加語意 (semantics)**
+
+
+
+ClientApp（或 repo root） 建立一個人類可讀的資料夾
+
+```
+/ai-knowledge/
+```
+
+
+
+***
+
+
 ```
 Beads 是「結構化 issue 系統」，不是聊天紀錄器。
 
