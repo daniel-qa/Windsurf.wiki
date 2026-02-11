@@ -1,24 +1,36 @@
 * 設定 value 規則
 ```
-插入位置：implementationPlan 正下方
+請在檔案 zh-CN.js 中做「局部修改」：只修改 patch 區塊。
 
-縮排：8 個空格
 
-每個 key-value 都加逗號
+【定位錨點】
+找到完整匹配的行：
+        implementationPlan:
+若找不到，立即停止並回報「找不到錨點」。
 
+
+【插入位置】
+僅在 implementationPlan 正下方插入新的 key-value 對
+保持原縮排 8 空格和逗號
 不改動上方任何內容
 
-只修改 syllabus 區塊
 
-key 命名：
+【翻譯內容】
+{{input}}
 
-lowerCamelCase
 
-短、語意清楚
+【Key 命名規則】
+- lowerCamelCase
+- 短且語意清楚
+- 不與現有 key 重複
+- value重覆則不新增
 
-不與現有 key 重複
 
-value：如果已存在相同內容，不要新增
+【輸出格式】
+- unified diff patch
+- 每個 key-value 都加逗號
+- 不重新排序或格式化
+- 只修改 patch 區塊
 ```
 
 * Template Ex
