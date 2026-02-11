@@ -17,59 +17,43 @@ ClientApp（或 repo root） 建立一個人類可讀的資料夾
 把下面內容放進去（可以直接用）：
 
 ```
-# Bead: i18n Patch Namespace Strategy
+# Bead：多語系字串新增流程（i18n Insert Workflow）
 
+此 Bead 定義「新增翻譯字串時的固定行為」，與 namespace 無關。
+Template 會提供 namespace，本 Bead 只負責如何安全插入。
 
-## Context
+---
 
+## 必須遵守的行為
 
-This project uses a global `patch` namespace inside locale files
-to store cross-feature UI strings that may be reused across modules.
+1️⃣ 只允許在指定 namespace 區塊內操作
+不得搜尋整檔取代、不得跨區塊修改。
 
+2️⃣ 新增前必須進行語意去重（Semantic Deduplication）
+若已有語意相同的 key，必須重用，不得新增同義 key。
+判斷依據為「功能語意」，不是字面是否完全相同。
 
-Historically, this namespace acts as a shared terminology pool,
-not feature-specific translations.
+3️⃣ key 命名必須遵守專案慣例：camelCase。
 
+4️⃣ 僅允許插入，不得：
+- 重新排序
+- 重新格式化
+- 修改既有字串
+- 清理舊 key
 
-## Design Intent
+5️⃣ 必須保持原始縮排、逗號、排列方式完全一致。
 
+6️⃣ translation table 視為「追加式資料結構（append-only）」，
+除非 Template 明確要求，否則禁止覆寫。
 
-- Avoid duplicated wording across different features.
-- Prefer **semantic reuse** over creating new keys.
-- Keep git diffs minimal by inserting keys only at anchor points.
-- Maintain stable keys because external systems may reference them.
+---
 
+## 此 Bead 不關心
 
-## Naming Conventions
+- namespace 名稱（由 Template 決定）
+- 本次新增的內容（由 Template 提供）
 
-
-- lowerCamelCase
-- concise noun-based wording
-- do not prefix with feature name (patch is already global)
-
-
-## When Adding New Strings
-
-
-Before creating a new key, always:
-
-
-1. Search existing keys in `patch`.
-2. If meaning overlaps, reuse the key.
-3. Only create new keys for genuinely new concepts.
-
-
-## Why This Matters
-
-
-Duplicate keys create:
-- translation drift
-- Crowdin conflicts
-- harder diff reviews
-- inconsistent UX wording
-
-
-This project optimizes for **terminology consistency over local clarity**.
+本 Bead 只定義「如何做」，不定義「做什麼」。
 ```
 
 ***
