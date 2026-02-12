@@ -8,6 +8,32 @@
 | 可持續數週 | 很難        | 這就是設計目標                 |
 | 本質    | Chat log  | Agent 的工作記憶庫            |
 
+
+**Beads 做的事不是保存 prompt，而是把它「結晶化」**
+
+它會把原本藏在 prompt 裡的這些東西抽出來：
+
+任務是什麼（task）
+
+子步驟有哪些（subtasks）
+
+彼此依賴關係（dependency graph）
+
+現在做到哪（state）
+
+為什麼這樣做（decision trace）
+
+然後存成像這樣的結構（概念上）：
+
+```
+beads/
+ ├─ issue-123.json
+ ├─ issue-124.json
+ └─ graph.json
+```
+**這些是 資料，不是對話**。
+
+
 如果你正在設計自己的 AI workflow，可以把它想成：
 
 ```
