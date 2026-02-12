@@ -13,15 +13,15 @@
 
 它會把原本藏在 prompt 裡的這些東西抽出來：
 
-任務是什麼（task）
+任務是什麼（**task**）
 
-子步驟有哪些（subtasks）
+子步驟有哪些（**subtasks**）
 
-彼此依賴關係（dependency graph）
+彼此依賴關係（**dependency graph**）
 
-現在做到哪（state）
+現在做到哪（**state**）
 
-為什麼這樣做（decision trace）
+為什麼這樣做（**decision trace**）
 
 然後存成像這樣的結構（概念上）：
 
