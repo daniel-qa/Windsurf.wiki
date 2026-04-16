@@ -24,6 +24,25 @@ mempalace mine C:\IES5\TEAMModelOS\TEAMModelOS\Controllers
 
 在 Windsurf 的 MCP 設定中（mcp_config.json），加入：
 
+C:\Users\daniel\.codeium\windsurf\mcp_config.json
+
+```
+{
+  "mcpServers": {
+    "pencil": {
+      "name": "pencil",
+      "transport": "stdio",
+      "command": "c:\\Users\\daniel\\.windsurf\\extensions\\highagency.pencildev-0.6.42-universal\\out\\mcp-server-windows-x64.exe",
+      "args": [
+        "--app",
+        "windsurf"
+      ],
+      "env": {}
+    }
+  }
+}
+```
+加入
 ```
 {
   "mcpServers": {
