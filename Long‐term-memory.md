@@ -1,6 +1,22 @@
 
 ### Memplace 
 
+**快速入門**
+
+```
+# Mine content into the palace
+mempalace mine ~/projects/myapp                    # project files
+mempalace mine ~/chats/ --mode convos              # conversation exports
+
+# Search
+mempalace search "why did we switch to GraphQL"
+
+# Load context for a new session
+mempalace wake-up
+```
+
+***
+
 * 1 .會專案建立一個專屬的記憶索引。
 
 ```
