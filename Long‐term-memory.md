@@ -17,6 +17,36 @@
 ```
 ***
 
+如果你是在做「整理優化」
+
+👉 幫它們加分層更重要，而不是刪除
+
+例如：
+```
+Core Layer:
+- Core
+
+Compute Layer:
+- Functions
+
+Communication:
+- Grpc
+
+Data Layer:
+- Blob
+- Cosmos
+
+Platform:
+- Azure
+
+Domain:
+- Record
+- Content
+- Region
+```
+
+***
+
 核心專案是 IES5，那麼在 MemPalace 的邏輯中，IES5 應該是最高層級的 Wing（側翼），而 Azure 的各項服務則適合歸類為 Rooms（房間） 或 Topics（主題）。
 
 雖然 MemPalace 的掃描介面將它們初步列在 PROJECTS 候選名單中，但為了讓記憶結構更符合你的開發直覺，建議透過 [edit] 進行以下歸類：
