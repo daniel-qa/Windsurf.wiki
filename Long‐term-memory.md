@@ -28,7 +28,7 @@ mempalace mine C:\IES5\TEAMModelOS\TEAMModelOS\Controllers
 {
   "mcpServers": {
     "mempalace": {
-      "command": "C:\\Tools\\mempalace\\venv\\Scripts\\python.exe",
+      "command": "C:\\Users\\daniel\\AppData\\Local\\Programs\\Python\\Python314\\python.exe",
       "args": ["-m", "mempalace.mcp_server"],
       "env": {
         "MEMPALACE_HOME": "C:\\mempalace"
