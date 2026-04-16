@@ -6,7 +6,7 @@
 ```
 # Mine content into the palace
 mempalace mine ~/projects/myapp                    # project files
-mempalace mine ~/chats/ --mode convos              # conversation exports
+mempalace mine ~/chats/ --mode convos              # conversation exports，(「繼承」你過去在其他地方（如 ChatGPT、Claude 官網或之前的對話）所累積的知識)
 
 # Search
 mempalace search "why did we switch to GraphQL"
