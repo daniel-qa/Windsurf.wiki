@@ -1,4 +1,6 @@
 
+* [Long-term memory (長期記憶)](https://github.com/daniel-qa/Windsurf/wiki/Long%E2%80%90term-memory)
+
 * [自定義 Template](https://github.com/daniel-qa/Windsurf/wiki/%E8%87%AA%E5%AE%9A%E7%BE%A9-Template)
 
 * [多語系翻譯字串處理](https://github.com/daniel-qa/Windsurf/wiki/%E5%A4%9A%E8%AA%9E%E7%B3%BB%E7%BF%BB%E8%AD%AF%E5%AD%97%E4%B8%B2%E8%99%95%E7%90%86)
