@@ -46,27 +46,35 @@ Domain:
 ```
 
 ```
-  WING: teammodelos
-  (796 files found, rooms detected from folder structure)
+    WING: teammodelos
+  (486 files found, rooms detected from folder structure)
 
-    ROOM: azurecosmosdbemulator
-          Files from AzureCosmosDBEmulator/
-    ROOM: cloudaslibx
-          Files from ClouDASLibx/
-    ROOM: teammodelbi
-          Files from TEAMModelBI/
-    ROOM: teammodelos
-          Files from TEAMModelOS/
-    ROOM: teammodelos.extension
-          Files from TEAMModelOS.Extension/
-    ROOM: teammodelos.function
-          Files from TEAMModelOS.Function/
-    ROOM: teammodelos.functionv4
-          Files from TEAMModelOS.FunctionV4/
-    ROOM: teammodelos.sdk
-          Files from TEAMModelOS.SDK/
+    ROOM: bin
+          Files from bin/
+    ROOM: clientapp
+          Files from ClientApp/
+    ROOM: codex
+          Files from codex/
     ROOM: backend
           Files from Controllers/
+    ROOM: filter
+          Files from Filter/
+    ROOM: jsonfile
+          Files from JsonFile/
+    ROOM: lang
+          Files from Lang/
+    ROOM: lib
+          Files from Lib/
+    ROOM: loglang
+          Files from LogLang/
+    ROOM: obj
+          Files from obj/
+    ROOM: properties
+          Files from Properties/
+    ROOM: wwwroot
+          Files from wwwroot/
+    ROOM: frontend
+          Files from Client/
     ROOM: general
           Files that don't fit other rooms
 ```
