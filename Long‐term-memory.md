@@ -24,7 +24,7 @@ mempalace mine C:\IES5\TEAMModelOS\TEAMModelOS\Controllers
 
 在 Windsurf 的 MCP 設定中（mcp_config.json），加入：
 
-C:\Users\daniel\.codeium\windsurf\mcp_config.json
+C:\Users\daniel\\.codeium\windsurf\mcp_config.json
 
 ```
 {
