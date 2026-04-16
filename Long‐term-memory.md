@@ -20,7 +20,7 @@ mempalace mine C:\IES5\TEAMModelOS\TEAMModelOS\ClientApp\src
 mempalace mine C:\IES5\TEAMModelOS\TEAMModelOS\Controllers
 ```
 
-* 3 .整合 Windsurf MCP
+* 3 .整合 Windsurf MCP [#](https://docs.windsurf.com/windsurf/cascade/mcp)
 
 在 Windsurf 的 MCP 設定中（mcp_config.json），加入：
 
