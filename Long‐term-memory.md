@@ -5,7 +5,7 @@
 
 ```
 # Mine content into the palace
-mempalace mine ~/projects/myapp                    # project files     (讓 MemPalace 掃描並學習你指定的專案原始碼，進行「程式碼挖掘」。)   
+mempalace mine ~/projects/myapp                    # project files,(讓 MemPalace 掃描並學習專案原始碼，進行「程式碼挖掘」。)   
 mempalace mine ~/chats/ --mode convos              # conversation exports，(「繼承」如 ChatGPT、Claude 所累積的知識)
 
 # Search
