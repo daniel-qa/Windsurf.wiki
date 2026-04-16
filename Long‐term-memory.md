@@ -45,6 +45,32 @@ Domain:
 - Region
 ```
 
+```
+  WING: teammodelos
+  (796 files found, rooms detected from folder structure)
+
+    ROOM: azurecosmosdbemulator
+          Files from AzureCosmosDBEmulator/
+    ROOM: cloudaslibx
+          Files from ClouDASLibx/
+    ROOM: teammodelbi
+          Files from TEAMModelBI/
+    ROOM: teammodelos
+          Files from TEAMModelOS/
+    ROOM: teammodelos.extension
+          Files from TEAMModelOS.Extension/
+    ROOM: teammodelos.function
+          Files from TEAMModelOS.Function/
+    ROOM: teammodelos.functionv4
+          Files from TEAMModelOS.FunctionV4/
+    ROOM: teammodelos.sdk
+          Files from TEAMModelOS.SDK/
+    ROOM: backend
+          Files from Controllers/
+    ROOM: general
+          Files that don't fit other rooms
+```
+
 ***
 
 核心專案是 IES5，那麼在 MemPalace 的邏輯中，IES5 應該是最高層級的 Wing（側翼），而 Azure 的各項服務則適合歸類為 Rooms（房間） 或 Topics（主題）。
