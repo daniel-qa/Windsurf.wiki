@@ -1,6 +1,10 @@
 
 ### Memplace 
 
+核心專案是 IES5，那麼在 MemPalace 的邏輯中，IES5 應該是最高層級的 Wing（側翼），而 Azure 的各項服務則適合歸類為 Rooms（房間） 或 Topics（主題）。
+
+***
+
 **快速入門**
 
 ```
