@@ -9,6 +9,17 @@ mempalace init C:\IES5\TEAMModelOS
 
 * 2 .挖掘專案程式碼
 
+
+
+```
+# 讓 MemPalace 讀取你的前端程式碼
+mempalace mine C:\IES5\TEAMModelOS\TEAMModelOS\ClientApp\src
+``` 
+```
+# 如果也想記住後端邏輯
+mempalace mine C:\IES5\TEAMModelOS\TEAMModelOS\Controllers
+```
+
 * 3 .整合 Windsurf MCP
 
 在 Windsurf 的 MCP 設定中（mcp_config.json），加入：
@@ -25,15 +36,6 @@ mempalace init C:\IES5\TEAMModelOS
     }
   }
 }
-```
-
-```
-# 讓 MemPalace 讀取你的前端程式碼
-mempalace mine C:\IES5\TEAMModelOS\TEAMModelOS\ClientApp\src
-``` 
-```
-# 如果也想記住後端邏輯
-mempalace mine C:\IES5\TEAMModelOS\TEAMModelOS\Controllers
 ```
 ***
 
