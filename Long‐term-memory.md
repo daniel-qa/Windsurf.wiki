@@ -1,11 +1,22 @@
 
 ### Memplace 
 
+* 1 .會專案建立一個專屬的記憶索引。
+
 ```
 mempalace init C:\IES5\TEAMModelOS
 ```
-這會為你的專案建立一個專屬的記憶索引。
 
+* 2 .挖掘專案程式碼
+
+```
+# 讓 MemPalace 讀取你的前端程式碼
+mempalace mine C:\IES5\TEAMModelOS\TEAMModelOS\ClientApp\src
+``` 
+```
+# 如果也想記住後端邏輯
+mempalace mine C:\IES5\TEAMModelOS\TEAMModelOS\Controllers
+```
 ***
 
 1 .**結構化關聯**： 它強迫 AI 把資訊分類到特定的「房間」。當 AI 進入「專案需求」這個房間時，它會同時看到「過去的決策」與「最新的更改」，從而理解事情的來龍去脈，而不是只看單詞的相似度。
