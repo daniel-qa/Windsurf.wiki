@@ -1,5 +1,7 @@
 ```
-mempalace mine C:\IES5\TEAMModelOS\TEAMModelOS\ --exclude "node_modules,bin,obj,.git,dist"
+bashmempalace init ~/projects/myapp
+
+mempalace mine ~/projects/myapp
 ```
 
 ***
