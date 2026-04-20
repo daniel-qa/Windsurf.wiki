@@ -1,3 +1,8 @@
+```
+mempalace mine C:\IES5\TEAMModelOS\TEAMModelOS\ --exclude "node_modules,bin,obj,.git,dist"
+```
+
+***
 
 ### Memplace 
 
