@@ -1,4 +1,6 @@
 
+* [Context Compression](https://github.com/daniel-qa/Windsurf/wiki/Context-Compression)
+
 * [Long-term memory (長期記憶)](https://github.com/daniel-qa/Windsurf/wiki/Long%E2%80%90term-memory)
 
 * [自定義 Template](https://github.com/daniel-qa/Windsurf/wiki/%E8%87%AA%E5%AE%9A%E7%BE%A9-Template)
