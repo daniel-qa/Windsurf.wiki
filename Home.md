@@ -1,4 +1,6 @@
 
+* [**專案架構資訊(AGENTS.md)**](https://github.com/daniel-qa/Windsurf/wiki/%E5%B0%88%E6%A1%88%E6%9E%B6%E6%A7%8B%E8%B3%87%E8%A8%8A(AGENTS.md))
+
 * [Context Compression](https://github.com/daniel-qa/Windsurf/wiki/Context-Compression)
 
 * [Long-term memory (長期記憶)](https://github.com/daniel-qa/Windsurf/wiki/Long%E2%80%90term-memory)
